@@ -50,15 +50,17 @@ Live Website
 
 Visit my portfolio here:
 
-[Richard Aina Portfolio](https://portfolio-richard-aina.vercel.app)
+[Richard Aina Portfolio](richard-aina-portfolio.vercel.app)
 
 CONTACT.
 
 I'm open to connecting with fellow developers, collaborating on projects, and exploring new opportunities.
 
 Portfolio: https://portfolio-richard-aina.vercel.app
-GitHub: [Add your GitHub profile here]
-LinkedIn: [Add your LinkedIn profile here]
+
+[[GitHub](https://github.com/richardaina29-art)]
+
+[[LinkedIn](https://www.linkedin.com/in/richard-aina-642799446)]
 
 
 

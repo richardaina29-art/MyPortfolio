@@ -242,6 +242,17 @@ h1 span {
     gap: 70px;
 }
 
+.hero-portrait {
+    display: block;
+    width: 96px;
+    height: 96px;
+    margin-bottom: 22px;
+    border: 2px solid var(--primary-light);
+    border-radius: 50%;
+    background: var(--surface-light);
+    object-fit: cover;
+}
+
 .hero-content h1 {
     font-size: clamp(2.7rem, 5.5vw, 4.5rem);
     font-weight: 700;
